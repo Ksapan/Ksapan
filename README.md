@@ -214,15 +214,6 @@ timeline
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ksapan&theme=tokyonight" width="49%" />
 </a>
 <a href="https://github.com/Ksapan">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ksapan&theme=tokyonight" width="49%" />
-</a>
-
-<br/>
-
-<a href="https://github.com/Ksapan">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ksapan&theme=tokyonight" width="49%" />
-</a>
-<a href="https://github.com/Ksapan">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ksapan&theme=tokyonight&utcOffset=5.5" width="49%" />
 </a>
 
