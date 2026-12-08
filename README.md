@@ -8,6 +8,11 @@
 
 <br/>
 
+<!-- Sleek Animated Developer Banner -->
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="420" />
+
+<br/><br/>
+
 <!-- Quick-Glance Strip -->
 <img src="https://img.shields.io/badge/📍_Location-India-0B0F19?style=for-the-badge&labelColor=1E1B4B&color=06B6D4" />
 <img src="https://img.shields.io/badge/💼_Experience-1.5%2B_Years-0B0F19?style=for-the-badge&labelColor=1E1B4B&color=4F46E5" />
@@ -312,6 +317,10 @@ const currentTask = {
 <a href="https://www.linkedin.com/in/sapankumar55/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://sapan-portfolio-gfvx-468.velyf-sapans-projects-1fd4a6d7.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF007F?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="tel:+919631705894"><img src="https://img.shields.io/badge/+91_9631705894-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
 
 <br/><br/>
 
