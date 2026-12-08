@@ -255,39 +255,43 @@ timeline
 
 > *"I engineer intelligent, autonomous systems that bridge traditional SaaS architecture with production-grade Generative AI."*
 
-<br/>
-
-```text
-┌─────────────────────────────────────────────────────────────┐
-│  ● ● ●   ksapan@quantum-cluster: ~                           │
-├─────────────────────────────────────────────────────────────┤
-│  OPERATOR      : Sapan Kumar                                 │
-│  ROLE          : AI/ML Engineer & Full Stack Architect       │
-│  KERNEL        : LangChain · LangGraph · Node.js Engine      │
-│  UPTIME        : 24/7 Autopilot                              │
-│  ENV           : AWS · Docker · Nginx · CI/CD                │
-│  AI_BRAIN      : GPT-4o · Claude · Gemini 1.5 Pro             │
-│  VECTORS       : Pinecone · ChromaDB · Qdrant · pgvector      │
-│  FOCUS         : Agentic AI, RAG Pipelines & Scalable SaaS    │
-│  LANGUAGES     : JS · TS · Python · Java · SQL · Bash         │
-│  DATABASES     : MongoDB · PostgreSQL · MySQL · Redis         │
-│  STATUS        : ● EXECUTING_AUTOMATION_QUEUES...             │
-└─────────────────────────────────────────────────────────────┘
-```
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=15&pause=1000&color=06B6D4&center=true&vCenter=true&width=720&lines=ksapan%40quantum-cluster%3A~%24+.%2Fstatus+--live;%E2%97%8F+EXECUTING_AUTOMATION_QUEUES...+%5B24%2F7+AUTOPILOT%5D" />
 
 </div>
 
-<br/>
+<table width="100%">
+<tr>
+<td width="52%" valign="top">
+
+```text
+● ● ●  ksapan@quantum-cluster: ~
+──────────────────────────────────────────────────
+OPERATOR  : Sapan Kumar
+ROLE      : AI/ML & Full Stack Architect
+KERNEL    : LangChain · LangGraph · Node.js
+UPTIME    : 24/7 Autopilot
+ENV       : AWS · Docker · Nginx · CI/CD
+AI_BRAIN  : GPT-4o · Claude · Gemini 1.5 Pro
+VECTORS   : Pinecone · ChromaDB · Qdrant · pgvector
+STATUS    : ● EXECUTING_AUTOMATION_QUEUES...
+```
+
+</td>
+<td width="48%" valign="top">
 
 ```javascript
 const currentTask = {
-  ai_ml:    ["LangChain", "LangGraph", "RAG Pipelines", "Vector Search", "Prompt Engineering"],
-  backend:  ["Node.js", "Express.js", "TypeScript", "Microservices", "BullMQ"],
-  frontend: ["React.js", "Next.js", "Redux Toolkit", "Tailwind CSS"],
+  ai_ml:    ["LangChain", "LangGraph", "RAG", "Vectors"],
+  backend:  ["Node.js", "TypeScript", "BullMQ", "Redis"],
+  frontend: ["React.js", "Next.js", "Tailwind CSS"],
   cloud:    ["AWS EC2/S3", "Docker", "Nginx", "CI/CD"],
   status:   "EXECUTING_AUTOMATION_QUEUES..."
 };
 ```
+
+</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=2&section=header" width="100%" />
 
