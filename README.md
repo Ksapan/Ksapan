@@ -105,11 +105,17 @@ status: "● EXECUTING_AUTOMATION_QUEUES..."
 
 ## 🏗️ Featured Builds
 
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=15&pause=1200&color=06B6D4&center=true&vCenter=true&width=780&lines=6%2B+Production+AI+%26+SaaS+Systems+Shipped;RAG+Pipelines+%E2%80%A2+Autonomous+Agents+%E2%80%A2+Distributed+Queues;Built+for+Scale%2C+Low+Latency+%26+Real-World+Impact" />
+</div>
+
 <table width="100%" cellspacing="0" cellpadding="12">
 <tr>
 <td width="50%" valign="top">
 
 ### 🕵️ AI on Hunt <sub>(AOH)</sub>
+![Highlight](https://img.shields.io/badge/⚡_Highlight-Semantic_RAG_%2B_ATS_Autofill-06B6D4?style=flat-square&labelColor=1E1B4B)
+
 > Semantic RAG job-matching, resume-to-JSON extraction, multi-tenant RBAC & Chrome Extension ATS autofill.
 
 ![LangChain](https://img.shields.io/badge/-LangChain-1a1a2e?style=flat-square) ![RAG](https://img.shields.io/badge/-RAG-1a1a2e?style=flat-square) ![pgvector](https://img.shields.io/badge/-pgvector-1a1a2e?style=flat-square) ![Node.js](https://img.shields.io/badge/-Node.js-1a1a2e?style=flat-square)
@@ -117,6 +123,8 @@ status: "● EXECUTING_AUTOMATION_QUEUES..."
 ---
 
 ### 🦉 AutomationOwl
+![Highlight](https://img.shields.io/badge/🤖_Highlight-Stateful_Multi--Agent_Queues-4F46E5?style=flat-square&labelColor=1E1B4B)
+
 > Stateful multi-step AI Agent workflows with Redis/BullMQ queues & Dockerized AWS EC2 microservices.
 
 ![LangGraph](https://img.shields.io/badge/-LangGraph-1a1a2e?style=flat-square) ![Redis](https://img.shields.io/badge/-Redis-1a1a2e?style=flat-square) ![BullMQ](https://img.shields.io/badge/-BullMQ-1a1a2e?style=flat-square) ![Docker](https://img.shields.io/badge/-Docker-1a1a2e?style=flat-square)
@@ -124,6 +132,8 @@ status: "● EXECUTING_AUTOMATION_QUEUES..."
 ---
 
 ### 🎤 AI Interview Prep
+![Highlight](https://img.shields.io/badge/🎙️_Highlight-Real--Time_Voice_Evaluator-7C3AED?style=flat-square&labelColor=1E1B4B)
+
 > Low-latency voice AI evaluator with real-time soft-skill & technical accuracy analytics.
 
 ![Next.js](https://img.shields.io/badge/-Next.js-1a1a2e?style=flat-square) ![Firebase](https://img.shields.io/badge/-Firebase-1a1a2e?style=flat-square) ![Voice_AI](https://img.shields.io/badge/-Voice_AI-1a1a2e?style=flat-square)
@@ -132,6 +142,8 @@ status: "● EXECUTING_AUTOMATION_QUEUES..."
 <td width="50%" valign="top">
 
 ### 🧘 YogLiving
+![Highlight](https://img.shields.io/badge/💬_Highlight-Conversational_AI_%2B_Payments-06B6D4?style=flat-square&labelColor=1E1B4B)
+
 > Multi-turn conversational AI booking assistant with context memory & Razorpay webhook reconciliation.
 
 ![Next.js](https://img.shields.io/badge/-Next.js-1a1a2e?style=flat-square) ![Node.js](https://img.shields.io/badge/-Node.js-1a1a2e?style=flat-square) ![Razorpay](https://img.shields.io/badge/-Razorpay-1a1a2e?style=flat-square)
@@ -139,6 +151,8 @@ status: "● EXECUTING_AUTOMATION_QUEUES..."
 ---
 
 ### 🧾 Payroll & Enterprise ERP
+![Highlight](https://img.shields.io/badge/📊_Highlight-Automated_Compliance_%26_Payslips-4F46E5?style=flat-square&labelColor=1E1B4B)
+
 > Automated PF/PT/ESIC/TDS compliance engine, geo-verified attendance & PDF payslip generation.
 
 ![React.js](https://img.shields.io/badge/-React.js-1a1a2e?style=flat-square) ![Node.js](https://img.shields.io/badge/-Node.js-1a1a2e?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-1a1a2e?style=flat-square)
@@ -146,6 +160,8 @@ status: "● EXECUTING_AUTOMATION_QUEUES..."
 ---
 
 ### 🚗 AI Auto Parts
+![Highlight](https://img.shields.io/badge/🔍_Highlight-Vector_Semantic_Search-7C3AED?style=flat-square&labelColor=1E1B4B)
+
 > Vector-embedding semantic search e-commerce engine with granular catalog optimization.
 
 ![Next.js](https://img.shields.io/badge/-Next.js-1a1a2e?style=flat-square) ![OpenAI](https://img.shields.io/badge/-OpenAI-1a1a2e?style=flat-square) ![MongoDB](https://img.shields.io/badge/-MongoDB-1a1a2e?style=flat-square)
@@ -279,6 +295,10 @@ const currentTask = {
 
 <div align="center">
 
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=16&pause=1200&color=06B6D4&center=true&vCenter=true&width=720&lines=Open+to+AI%2FML+%26+Backend+Engineering+Roles;Let's+Build+Autonomous+Systems+Together;Average+Response+Time%3A+%3C+24+Hours+%E2%9A%A1" />
+
+<br/>
+
 <a href="mailto:ksapan73@gmail.com"><img src="https://img.shields.io/badge/Gmail-18181B?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/Ksapan"><img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/sapankumar55/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -287,6 +307,6 @@ const currentTask = {
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,25:1E1B4B,50:4F46E5,75:06B6D4,100:0B0F19&height=140&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,25:1E1B4B,50:4F46E5,75:06B6D4,100:0B0F19&height=160&section=footer&text=Let's%20Build%20Something%20Autonomous!&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=68" width="100%" />
 
 </div>
