@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,20:1E1B4B,45:4F46E5,70:7C3AED,100:06B6D4&height=260&section=header&text=SAPAN%20KUMAR&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Agentic%20AI%20Architect%20%E2%80%A2%20Full%20Stack%20Builder&descAlignY=58&descSize=17" width="100%" />
 
 <!-- Multi-line Typing Animation -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=850&lines=Generative+AI+%26+Agentic+Systems+Engineer;RAG+Pipelines+%7C+LangChain+%7C+LangGraph;Full+Stack+MERN+%26+TypeScript+Architect;Cloud-Native+%7C+Docker+%7C+AWS+%7C+CI%2FCD" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&pause=2000&color=06B6D4&center=true&vCenter=true&width=850&lines=Software+Engineer;AI+%26+ML+Engineer;Full+Stack+Developer;Backend+%26+Agentic+Systems+Architect" />
 
 <br/>
 
