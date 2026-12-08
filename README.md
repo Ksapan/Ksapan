@@ -211,39 +211,32 @@ timeline
 <div align="center">
 
 <a href="https://github.com/Ksapan">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ksapan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ksapan&theme=tokyonight" width="49%" />
 </a>
 <a href="https://github.com/Ksapan">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ksapan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ksapan&theme=tokyonight" width="49%" />
 </a>
 
 <br/>
+
+<a href="https://github.com/Ksapan">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ksapan&theme=tokyonight" width="49%" />
+</a>
+<a href="https://github.com/Ksapan">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ksapan&theme=tokyonight&utcOffset=5.5" width="49%" />
+</a>
+
+<br/><br/>
 
 <a href="https://github.com/Ksapan">
   <img src="https://streak-stats.demolab.com/?user=Ksapan&theme=tokyonight&hide_border=true&background=0D1117" width="68%" />
 </a>
 
-<br/>
-
-<a href="https://github.com/Ksapan">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ksapan&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=06B6D4&line=4F46E5&point=7C3AED&area=true" width="98%" />
-</a>
-
 <br/><br/>
 
-<!-- Commit & Contribution Activity -->
 <a href="https://github.com/Ksapan">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ksapan&theme=tokyonight" width="98%" />
 </a>
-
-<br/><br/>
-
-<!-- Animated Contribution Snake (requires GitHub Action Platane/snk on Ksapan/Ksapan) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ksapan/Ksapan/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ksapan/Ksapan/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Ksapan/Ksapan/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
 
 </div>
 
