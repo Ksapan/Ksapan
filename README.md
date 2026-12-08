@@ -103,6 +103,26 @@ status: "● EXECUTING_AUTOMATION_QUEUES..."
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=2&section=header" width="100%" />
 
+## ⚡ Engineering Impact & Live Workflow
+
+<table width="100%">
+<tr>
+<td width="42%" align="center">
+<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="100%" style="border-radius:14px;" />
+</td>
+<td width="58%" valign="middle">
+
+- 🚀 **6+ Production Systems:** Shipped Agentic AI, RAG, Voice AI & Enterprise SaaS
+- ⚡ **40% Latency Reduction:** Hybrid vector search + Redis caching in production
+- 🤖 **Autonomous Workflows:** LangChain & LangGraph multi-step tool-calling agents
+- 🏗️ **Scale & Reliability:** BullMQ async queues, multi-tenant RBAC, Docker on AWS EC2
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=2&section=header" width="100%" />
+
 ## 🏗️ Featured Builds
 
 <div align="center">
