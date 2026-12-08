@@ -1,14 +1,14 @@
 <div align="center">
 
-<!-- Animated gradient header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,20:1E1B4B,45:4F46E5,70:7C3AED,100:06B6D4&height=270&section=header&text=SAPAN%20KUMAR&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20•%20Agentic%20AI%20Architect%20•%20Full%20Stack%20Builder&descAlignY=58&descSize=17" width="100%" />
+<!-- Animated Gradient Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,20:1E1B4B,45:4F46E5,70:7C3AED,100:06B6D4&height=260&section=header&text=SAPAN%20KUMAR&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Agentic%20AI%20Architect%20%E2%80%A2%20Full%20Stack%20Builder&descAlignY=58&descSize=17" width="100%" />
 
-<!-- Multi-line typing animation -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=23&pause=1000&color=06B6D4&center=true&vCenter=true&width=850&lines=Generative+AI+%26+Agentic+Systems+Engineer;RAG+Pipelines+%7C+LangChain+%7C+LangGraph;Full+Stack+MERN+%26+TypeScript+Architect;Cloud-Native+%7C+Docker+%7C+AWS+%7C+CI%2FCD" />
+<!-- Multi-line Typing Animation -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=850&lines=Generative+AI+%26+Agentic+Systems+Engineer;RAG+Pipelines+%7C+LangChain+%7C+LangGraph;Full+Stack+MERN+%26+TypeScript+Architect;Cloud-Native+%7C+Docker+%7C+AWS+%7C+CI%2FCD" />
 
 <br/>
 
-<!-- Quick-glance strip -->
+<!-- Quick-Glance Strip -->
 <img src="https://img.shields.io/badge/📍_Location-India-0B0F19?style=for-the-badge&labelColor=1E1B4B&color=06B6D4" />
 <img src="https://img.shields.io/badge/💼_Experience-1.5%2B_Years-0B0F19?style=for-the-badge&labelColor=1E1B4B&color=4F46E5" />
 <img src="https://img.shields.io/badge/🟢_Status-Open_to_Work-0B0F19?style=for-the-badge&labelColor=1E1B4B&color=06B6D4" />
@@ -16,7 +16,7 @@
 
 <br/><br/>
 
-<!-- Social row -->
+<!-- Social Row -->
 <a href="https://www.linkedin.com/in/sapankumar55/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
 <a href="mailto:ksapan73@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
 <a href="https://github.com/Ksapan"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" /></a>&nbsp;
@@ -25,7 +25,7 @@
 
 <br/><br/>
 
-<!-- Live counters -->
+<!-- Live Counters -->
 <img src="https://komarev.com/ghpvc/?username=Ksapan&label=PROFILE+VIEWS&color=06B6D4&style=for-the-badge" />
 <img src="https://img.shields.io/github/followers/Ksapan?style=for-the-badge&color=4F46E5&label=FOLLOWERS&labelColor=1E1B4B" />
 
@@ -33,36 +33,31 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=3&section=header" width="100%" />
 
-<br/>
-
-## 🧭 About Me
+## 🧭 Snapshot
 
 <table width="100%">
 <tr>
-<td width="60%" valign="top">
+<td width="58%" valign="middle">
+
+- 🤖 **Building:** Production-grade Agentic AI & RAG platforms
+- ⚡ **Impact:** Cut RAG & API latency by **40%** via hybrid search + caching
+- 🏗️ **Stack:** LangChain · LangGraph · Node.js · TypeScript · Next.js · AWS
+- 🎯 **Focus:** Reliable AI systems that go from prototype to production
 
 ```yaml
 whoami: Sapan Kumar
-role: "AI/ML Engineer • Agentic AI & Backend Architect"
-based_in: "India"
-currently_building: "Production-grade Agentic AI & RAG platforms"
-currently_learning: "Multi-agent orchestration @ scale, LangGraph state machines"
-ask_me_about: [GenAI, RAG, LangChain, Node.js, System Design, SaaS Architecture]
-fun_fact: "I ship AI agents that automate the boring parts of work — so humans don't have to."
+role: "AI/ML & Backend Architect"
+status: "● EXECUTING_AUTOMATION_QUEUES..."
 ```
 
-I'm a Software Engineer who works at the intersection of **Generative AI** and **scalable backend architecture** — designing Agentic AI workflows, RAG pipelines, and multi-tenant SaaS platforms that go from prototype to production. I care about clean systems, fast retrieval, and AI that's actually reliable, not just a demo.
-
 </td>
-<td width="40%" align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" style="border-radius:18px;" />
+<td width="42%" align="center">
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" style="border-radius:16px;" />
 </td>
 </tr>
 </table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=2&section=header" width="100%" />
-
-<br/>
 
 ## ⚡ Tech Arsenal
 
@@ -85,23 +80,11 @@ I'm a Software Engineer who works at the intersection of **Generative AI** and *
 
 <img src="https://skillicons.dev/icons?i=js,ts,python,java,react,nextjs,redux,html,css,tailwind,bootstrap" />
 
-**Backend & Distributed Systems**
+**Backend, Databases & Cloud**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,redis,graphql" />
-<img src="https://img.shields.io/badge/BullMQ-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socket.io&logoColor=white" />
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis" />
-
-**Cloud, DevOps & Tools**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,github,vercel,postman,figma" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,redis,graphql,mongodb,postgres,mysql,aws,docker,linux,nginx,git,github,vercel" />
 
 </div>
-
-<br/>
 
 <details>
 <summary><b>📊 Proficiency Breakdown (click to expand)</b></summary>
@@ -114,13 +97,11 @@ I'm a Software Engineer who works at the intersection of **Generative AI** and *
 | React.js / Next.js / Redux Toolkit | ██████████████████░░░░ 85% |
 | MongoDB / PostgreSQL / Redis | ███████████████████░░░ 88% |
 | Docker / AWS / CI-CD | █████████████████░░░░░ 80% |
-| Python / ML Fundamentals (Pandas, Scikit-Learn) | ████████████████░░░░░░ 75% |
+| Python / ML (Pandas, Scikit-Learn) | ████████████████░░░░░░ 75% |
 
 </details>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=2&section=header" width="100%" />
-
-<br/>
 
 ## 🏗️ Featured Builds
 
@@ -129,57 +110,45 @@ I'm a Software Engineer who works at the intersection of **Generative AI** and *
 <td width="50%" valign="top">
 
 ### 🕵️ AI on Hunt <sub>(AOH)</sub>
-**Agentic AI Talent Acquisition Platform**
+> Semantic RAG job-matching, resume-to-JSON extraction, multi-tenant RBAC & Chrome Extension ATS autofill.
 
-> Semantic search + RAG matching candidates to jobs, structured resume-to-JSON extraction, multi-tenant RBAC, and a Chrome Extension that autofills external ATS forms via backend AI APIs.
+![LangChain](https://img.shields.io/badge/-LangChain-1a1a2e?style=flat-square) ![RAG](https://img.shields.io/badge/-RAG-1a1a2e?style=flat-square) ![pgvector](https://img.shields.io/badge/-pgvector-1a1a2e?style=flat-square) ![Node.js](https://img.shields.io/badge/-Node.js-1a1a2e?style=flat-square)
 
-![LangChain](https://img.shields.io/badge/-LangChain-1a1a2e?style=flat-square) ![OpenAI](https://img.shields.io/badge/-OpenAI-1a1a2e?style=flat-square) ![RAG](https://img.shields.io/badge/-RAG-1a1a2e?style=flat-square) ![pgvector](https://img.shields.io/badge/-pgvector-1a1a2e?style=flat-square) ![Node.js](https://img.shields.io/badge/-Node.js-1a1a2e?style=flat-square) ![MongoDB](https://img.shields.io/badge/-MongoDB-1a1a2e?style=flat-square)
-
-<br/>
+---
 
 ### 🦉 AutomationOwl
-**AI Agent & Distributed Workflow Platform**
+> Stateful multi-step AI Agent workflows with Redis/BullMQ queues & Dockerized AWS EC2 microservices.
 
-> Multi-step AI Agent tool-calling with state + memory across sessions, Redis-backed BullMQ queues for retries and rate-limiting, Dockerized microservices on AWS EC2, event-driven webhook ingestion.
+![LangGraph](https://img.shields.io/badge/-LangGraph-1a1a2e?style=flat-square) ![Redis](https://img.shields.io/badge/-Redis-1a1a2e?style=flat-square) ![BullMQ](https://img.shields.io/badge/-BullMQ-1a1a2e?style=flat-square) ![Docker](https://img.shields.io/badge/-Docker-1a1a2e?style=flat-square)
 
-![LangGraph](https://img.shields.io/badge/-LangGraph-1a1a2e?style=flat-square) ![Vector_DB](https://img.shields.io/badge/-Vector_DB-1a1a2e?style=flat-square) ![Redis](https://img.shields.io/badge/-Redis-1a1a2e?style=flat-square) ![BullMQ](https://img.shields.io/badge/-BullMQ-1a1a2e?style=flat-square) ![Docker](https://img.shields.io/badge/-Docker-1a1a2e?style=flat-square) ![AWS_EC2](https://img.shields.io/badge/-AWS_EC2-1a1a2e?style=flat-square)
+---
 
-<br/>
+### 🎤 AI Interview Prep
+> Low-latency voice AI evaluator with real-time soft-skill & technical accuracy analytics.
 
-### 🎤 AI Interview Prep App
-**Real-Time Voice-Based AI Evaluator**
-
-> Low-latency voice pipelines with real-time speech/text models, delivering instant analytics on soft-skills and technical accuracy.
-
-![Next.js](https://img.shields.io/badge/-Next.js-1a1a2e?style=flat-square) ![Firebase](https://img.shields.io/badge/-Firebase-1a1a2e?style=flat-square) ![Voice_AI](https://img.shields.io/badge/-Voice_AI-1a1a2e?style=flat-square) ![LLM_APIs](https://img.shields.io/badge/-LLM_APIs-1a1a2e?style=flat-square)
+![Next.js](https://img.shields.io/badge/-Next.js-1a1a2e?style=flat-square) ![Firebase](https://img.shields.io/badge/-Firebase-1a1a2e?style=flat-square) ![Voice_AI](https://img.shields.io/badge/-Voice_AI-1a1a2e?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧘 YogLiving
-**Conversational AI Booking Platform**
+> Multi-turn conversational AI booking assistant with context memory & Razorpay webhook reconciliation.
 
-> Multi-turn LLM chatbot with context memory and domain guardrails, real-time transactional slot allocation, and Razorpay webhook reconciliation.
+![Next.js](https://img.shields.io/badge/-Next.js-1a1a2e?style=flat-square) ![Node.js](https://img.shields.io/badge/-Node.js-1a1a2e?style=flat-square) ![Razorpay](https://img.shields.io/badge/-Razorpay-1a1a2e?style=flat-square)
 
-![Next.js](https://img.shields.io/badge/-Next.js-1a1a2e?style=flat-square) ![Node.js](https://img.shields.io/badge/-Node.js-1a1a2e?style=flat-square) ![MongoDB](https://img.shields.io/badge/-MongoDB-1a1a2e?style=flat-square) ![Razorpay](https://img.shields.io/badge/-Razorpay-1a1a2e?style=flat-square) ![LLM_Chatbot](https://img.shields.io/badge/-LLM_Chatbot-1a1a2e?style=flat-square)
-
-<br/>
+---
 
 ### 🧾 Payroll & Enterprise ERP
-**Automated Financial & HR Scheduler**
+> Automated PF/PT/ESIC/TDS compliance engine, geo-verified attendance & PDF payslip generation.
 
-> Statutory compliance calculation engines (PF, PT, ESIC, TDS), geolocation-verified attendance tracking, and automated PDF payslip generation.
+![React.js](https://img.shields.io/badge/-React.js-1a1a2e?style=flat-square) ![Node.js](https://img.shields.io/badge/-Node.js-1a1a2e?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-1a1a2e?style=flat-square)
 
-![React.js](https://img.shields.io/badge/-React.js-1a1a2e?style=flat-square) ![Node.js](https://img.shields.io/badge/-Node.js-1a1a2e?style=flat-square) ![MongoDB](https://img.shields.io/badge/-MongoDB-1a1a2e?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-1a1a2e?style=flat-square) ![JWT](https://img.shields.io/badge/-JWT-1a1a2e?style=flat-square)
-
-<br/>
+---
 
 ### 🚗 AI Auto Parts
-**Cognitive Search E-Commerce Engine**
+> Vector-embedding semantic search e-commerce engine with granular catalog optimization.
 
-> Vector-embedding-powered semantic search for parts discovery, with granular admin controls for catalog optimization.
-
-![Next.js](https://img.shields.io/badge/-Next.js-1a1a2e?style=flat-square) ![Node.js](https://img.shields.io/badge/-Node.js-1a1a2e?style=flat-square) ![MongoDB](https://img.shields.io/badge/-MongoDB-1a1a2e?style=flat-square) ![OpenAI](https://img.shields.io/badge/-OpenAI-1a1a2e?style=flat-square)
+![Next.js](https://img.shields.io/badge/-Next.js-1a1a2e?style=flat-square) ![OpenAI](https://img.shields.io/badge/-OpenAI-1a1a2e?style=flat-square) ![MongoDB](https://img.shields.io/badge/-MongoDB-1a1a2e?style=flat-square)
 
 </td>
 </tr>
@@ -187,145 +156,66 @@ I'm a Software Engineer who works at the intersection of **Generative AI** and *
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=2&section=header" width="100%" />
 
-<br/>
-
 ## 💼 Career Timeline
 
 ```mermaid
 timeline
     title Professional Journey
-    2022 - 2025 : B.Sc. Information Technology, T.M.B.U.
-    2023 - 2024 : Java Full Stack Development, Ainwik Infotech
-                : DevOps & Cloud Engineering Certification
+    2022 - 2025 : B.Sc. IT, T.M.B.U.
+    2023 - 2024 : Java Full Stack & DevOps Certifications
     Jan 2025 - Jan 2026 : Software Engineer @ SM Infosoft
-                        : Built ERP, Payroll & Booking SaaS platforms
+                        : ERP, Payroll & Booking SaaS
     Jan 2026 - Present : Software Engineer (AI & Backend) @ Elite Workforce Inc.
-                       : Production RAG pipelines & Agentic AI workflows
-                       : Cut API latency by 40%
+                       : Production RAG & Agentic AI (-40% latency)
 ```
 
 <details>
-<summary><b>📌 Role details (click to expand)</b></summary>
+<summary><b>📌 Role Details & Education (click to expand)</b></summary>
+<br/>
 
 **Software Engineer (AI & Backend) — Elite Workforce Inc.** · *Jan 2026 – Present*
-- Architected end-to-end production RAG pipelines for parsing, chunking, and semantic indexing of resumes
-- Engineered autonomous Agentic AI workflows using LangChain function-calling for multi-step candidate evaluation
-- Built scalable Node.js/TypeScript services with JWT auth, RBAC, and multi-tenant isolation
-- Implemented Redis + BullMQ async worker queues for token-heavy embedding generation
-- Reduced response latency by **40%** via hybrid search & caching optimization
-- Containerized AI microservices with Docker, deployed on AWS EC2 behind Nginx
+- Production RAG pipelines, LangChain function-calling agents, Redis + BullMQ async queues
+- Reduced response latency by **40%** via hybrid search & caching; Dockerized on AWS EC2 + Nginx
 
 **Software Engineer — SM Infosoft** · *Jan 2025 – Jan 2026*
-- Developed enterprise ERP, booking, and operational SaaS applications
-- Engineered REST APIs for multi-user permissions and automated business logic
-- Integrated Razorpay payment gateways with async webhook validation
-- Built interactive React.js dashboards and optimized MongoDB/SQL schemas
+- Enterprise ERP, booking & SaaS APIs, Razorpay webhooks, React.js dashboards & MongoDB/SQL optimization
+
+| 🎓 Credential | Institution | Duration |
+|---|---|---|
+| B.Sc. Information Technology | Tilka Manjhi Bhagalpur University | 2022 – 2025 |
+| Java Full Stack Development | Ainwik Infotech | 2023 – 2024 |
+| DevOps & Cloud Engineering | Docker, Kubernetes, CI/CD | 2023 – 2024 |
 
 </details>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=2&section=header" width="100%" />
 
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/Ksapan">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ksapan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800" width="49%" />
+</a>
+<a href="https://github.com/Ksapan">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ksapan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800" width="49%" />
+</a>
+
 <br/>
 
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
 <a href="https://github.com/Ksapan">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Ksapan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800"
-    alt="Sapan's GitHub Stats"
-    width="49%"
-  />
+  <img src="https://streak-stats.demolab.com/?user=Ksapan&theme=tokyonight&hide_border=true&background=0D1117" width="68%" />
 </a>
 
-<a href="https://github.com/Ksapan">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ksapan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800"
-    alt="Sapan's Top Languages"
-    width="49%"
-  />
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
+<br/>
 
 <a href="https://github.com/Ksapan">
-  <img
-    src="https://streak-stats.demolab.com/?user=Ksapan&theme=tokyonight&hide_border=true&background=0D1117"
-    alt="Sapan's GitHub Streak"
-    width="70%"
-  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ksapan&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=06B6D4&line=4F46E5&point=7C3AED" width="98%" />
 </a>
-
-</div>
-
-
-
-## 🎓 Education & Certifications
-
-<div align="center">
-
-| 🎓 Credential | Institution | Duration |
-|---|---|---|
-| B.Sc. Information Technology | Tilka Manjhi Bhagalpur University (T.M.B.U.) | 2022 – 2025 |
-| Java Full Stack Development | Ainwik Infotech | 2023 – 2024 |
-| DevOps & Cloud Engineering — Docker, Kubernetes, CI/CD | — | 2023 – 2024 |
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=2&section=header" width="100%" />
-
-<br/>
-
-## 🖥️ System Terminal
-
-<div align="center">
-
-> *"I engineer intelligent, autonomous systems that bridge traditional SaaS architecture with production-grade Generative AI."*
-
-<br/>
-
-```text
-┌─────────────────────────────────────────────────────────────┐
-│  ● ● ●   ksapan@quantum-cluster: ~                           │
-├─────────────────────────────────────────────────────────────┤
-│  OPERATOR      : Sapan Kumar                                 │
-│  ROLE          : AI/ML Engineer & Full Stack Architect       │
-│  KERNEL        : LangChain · LangGraph · Node.js Engine      │
-│  UPTIME        : 24/7 Autopilot                              │
-│  ENV           : AWS · Docker · Nginx · CI/CD                │
-│  AI_BRAIN      : GPT-4o · Claude · Gemini 1.5 Pro             │
-│  VECTORS       : Pinecone · ChromaDB · Qdrant · pgvector      │
-│  FOCUS         : Agentic AI, RAG Pipelines & Scalable SaaS    │
-│  LANGUAGES     : JS · TS · Python · Java · SQL · Bash         │
-│  DATABASES     : MongoDB · PostgreSQL · MySQL · Redis         │
-│  STATUS        : ● EXECUTING_AUTOMATION_QUEUES...             │
-└─────────────────────────────────────────────────────────────┘
-```
-
-</div>
-
-<br/>
-
-```javascript
-const currentTask = {
-  ai_ml:    ["LangChain", "LangGraph", "RAG Pipelines", "Vector Search", "Prompt Engineering"],
-  backend:  ["Node.js", "Express.js", "TypeScript", "Microservices", "BullMQ"],
-  frontend: ["React.js", "Next.js", "Redux Toolkit", "Tailwind CSS"],
-  cloud:    ["AWS EC2/S3", "Docker", "Nginx", "CI/CD"],
-  status:   "EXECUTING_AUTOMATION_QUEUES..."
-};
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=2&section=header" width="100%" />
-
-<br/>
 
 ## 🌐 Let's Connect
 
@@ -339,8 +229,6 @@ const currentTask = {
 
 <br/><br/>
 
-### 🚀 Designing and deploying the intelligent, autonomous systems of tomorrow.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,25:1E1B4B,50:4F46E5,75:06B6D4,100:0B0F19&height=150&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,25:1E1B4B,50:4F46E5,75:06B6D4,100:0B0F19&height=140&section=footer" width="100%" />
 
 </div>
