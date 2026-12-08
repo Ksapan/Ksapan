@@ -210,10 +210,68 @@ timeline
 <br/>
 
 <a href="https://github.com/Ksapan">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ksapan&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=06B6D4&line=4F46E5&point=7C3AED" width="98%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ksapan&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=06B6D4&line=4F46E5&point=7C3AED&area=true" width="98%" />
 </a>
 
+<br/><br/>
+
+<!-- Commit & Contribution Activity -->
+<a href="https://github.com/Ksapan">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ksapan&theme=tokyonight" width="98%" />
+</a>
+
+<br/><br/>
+
+<!-- Animated Contribution Snake (requires GitHub Action Platane/snk on Ksapan/Ksapan) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ksapan/Ksapan/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ksapan/Ksapan/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Ksapan/Ksapan/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=2&section=header" width="100%" />
+
+## 🖥️ System Terminal
+
+<div align="center">
+
+> *"I engineer intelligent, autonomous systems that bridge traditional SaaS architecture with production-grade Generative AI."*
+
+<br/>
+
+```text
+┌─────────────────────────────────────────────────────────────┐
+│  ● ● ●   ksapan@quantum-cluster: ~                           │
+├─────────────────────────────────────────────────────────────┤
+│  OPERATOR      : Sapan Kumar                                 │
+│  ROLE          : AI/ML Engineer & Full Stack Architect       │
+│  KERNEL        : LangChain · LangGraph · Node.js Engine      │
+│  UPTIME        : 24/7 Autopilot                              │
+│  ENV           : AWS · Docker · Nginx · CI/CD                │
+│  AI_BRAIN      : GPT-4o · Claude · Gemini 1.5 Pro             │
+│  VECTORS       : Pinecone · ChromaDB · Qdrant · pgvector      │
+│  FOCUS         : Agentic AI, RAG Pipelines & Scalable SaaS    │
+│  LANGUAGES     : JS · TS · Python · Java · SQL · Bash         │
+│  DATABASES     : MongoDB · PostgreSQL · MySQL · Redis         │
+│  STATUS        : ● EXECUTING_AUTOMATION_QUEUES...             │
+└─────────────────────────────────────────────────────────────┘
+```
+
+</div>
+
+<br/>
+
+```javascript
+const currentTask = {
+  ai_ml:    ["LangChain", "LangGraph", "RAG Pipelines", "Vector Search", "Prompt Engineering"],
+  backend:  ["Node.js", "Express.js", "TypeScript", "Microservices", "BullMQ"],
+  frontend: ["React.js", "Next.js", "Redux Toolkit", "Tailwind CSS"],
+  cloud:    ["AWS EC2/S3", "Docker", "Nginx", "CI/CD"],
+  status:   "EXECUTING_AUTOMATION_QUEUES..."
+};
+```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=4,20,30,80&height=2&section=header" width="100%" />
 
