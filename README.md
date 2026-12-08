@@ -68,6 +68,10 @@ status: "● EXECUTING_AUTOMATION_QUEUES..."
 
 <div align="center">
 
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="320" />
+
+<br/><br/>
+
 **Generative AI · Agentic Systems · RAG**
 
 <img src="https://img.shields.io/badge/OpenAI_GPT4o-0052FF?style=for-the-badge&logo=openai&logoColor=white" />
@@ -307,6 +311,10 @@ const currentTask = {
 ## 🌐 Let's Connect
 
 <div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="320" />
+
+<br/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=16&pause=1200&color=06B6D4&center=true&vCenter=true&width=720&lines=Open+to+AI%2FML+%26+Backend+Engineering+Roles;Let's+Build+Autonomous+Systems+Together;Average+Response+Time%3A+%3C+24+Hours+%E2%9A%A1" />
 
